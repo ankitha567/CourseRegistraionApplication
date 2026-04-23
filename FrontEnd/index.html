@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Registration System</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #5f8ec4, #9b8a1d);
+      background-attachment: fixed;
+      color: #222;
+    }
+
+    header {
+      background: #4a483361;
+      color: #ffffff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 60px auto;
+      background: rgba(248, 244, 244, 0.46);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h2 {
+      color: #025c59;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .hero {
+      margin-bottom: 30px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .feature {
+      flex: 1;
+      max-width: 280px;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .feature:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .feature img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .feature h3 {
+        color: #025c59;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add-course.html">Add Course</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="register.html">Register Student</a></li>
+        <li><a href="registrations.html">Registrations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h2>Welcome to the Course Registration System</h2>
+      <p>Manage courses, register students, and track registrations all in one place. Our system makes academic management simple, efficient, and user-friendly.</p>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <img src="img1.jpg" alt="Add Courses">
+        <h3>Add Courses</h3>
+        <p>Easily create and manage new courses with detailed descriptions and credits.</p>
+      </div>
+      <div class="feature">
+        <img src="img2.jpg" alt="Register Students">
+        <h3>Register Students</h3>
+        <p>Quickly enroll students into courses and maintain accurate records.</p>
+      </div>
+      <div class="feature">
+        <img src="img3.jpg" alt="View Registrations">
+        <h3>View Registrations</h3>
+        <p>Track all student registrations in a clear and organized list format.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

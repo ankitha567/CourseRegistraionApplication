@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register Student</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #5f8ec4, #9b8a1d);
+      background-attachment: fixed;
+      color: #222;
+    }
+
+    header {
+        background: #4a483361;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 500px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      color: #087583;
+      margin-bottom: 20px;
+    }
+
+    form label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    form input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 6px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      margin-top: 20px;
+      background:  #087583;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #cac86b;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Course Registration System</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add-course.html">Add Course</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="register.html">Register Student</a></li>
+        <li><a href="registrations.html">Registrations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Register Student</h2>
+    <form id="registerForm">
+      <label for="studentName">Student Name</label>
+      <input type="text" id="studentName" placeholder="Enter student name" required>
+
+      <label for="studentEmail">Student Email</label>
+      <input type="email" id="studentEmail" placeholder="Enter student email" required>
+
+      <label for="courseId">Course ID</label>
+      <input type="number" id="courseId" placeholder="Enter course ID" required>
+
+      <button type="submit">Register</button>
+    </form>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="register.js"></script>
+</body>
+</html>

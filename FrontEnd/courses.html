@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #5f8ec4, #9b8a1d);
+      background-attachment: fixed;
+      color: #222;
+    }
+
+    header {
+        background: #4a483361;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    main {
+      max-width: 600px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+
+    h2 {
+      color: #087583;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 12px 20px;
+      background:  #087583;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    button:hover {
+      background: #cdd470;
+    }
+
+    #courseList {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    #courseList li {
+      background: #f9f9f9;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Course Registration System</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="add-course.html">Add Course</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="register.html">Register Student</a></li>
+        <li><a href="registrations.html">Registrations</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Courses</h2>
+    <button onclick="getCourses()">Load Courses</button>
+    <ul id="courseList"></ul>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="courses.js"></script>
+</body>
+</html>
